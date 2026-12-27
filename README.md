@@ -131,5 +131,5 @@ mvn test
 
 ## Team
 
-Built as a team project by **John Nakhla**, **Rawan Ibraheem** and **Salma Yehia**.
+Built as a team project by **John Nakhla**, **John Ayman**, **Rawan Ibraheem** and **Salma Yehia**.
 This repository is a fork of [John-Nakhla/Sync-Space](https://github.com/John-Nakhla/Sync-Space).
