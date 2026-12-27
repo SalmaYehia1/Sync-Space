@@ -6,7 +6,7 @@ Sync-Space lets a group create a room, invite others with a join code, and work 
 everyone chats, draws on the same whiteboard and shares files, and every change appears for the
 others in real time. The room admin controls who can edit, and can end or resume the session.
 
-![Java](https://img.shields.io/badge/Java-21-orange) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-4-6DB33F) ![React](https://img.shields.io/badge/React-19-61DAFB) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-336791) ![MongoDB](https://img.shields.io/badge/MongoDB-chat-47A248) ![Redis](https://img.shields.io/badge/Redis-pub%2Fsub-DC382D) ![Yjs](https://img.shields.io/badge/Yjs-CRDT-yellow)
+![Java](https://img.shields.io/badge/Java-21-orange) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-4-6DB33F) ![React](https://img.shields.io/badge/React-19-61DAFB) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-336791) ![MongoDB](https://img.shields.io/badge/MongoDB-7-47A248) ![Redis](https://img.shields.io/badge/Redis-7-DC382D) ![Yjs](https://img.shields.io/badge/Yjs-CRDT-yellow)
 
 ---
 
