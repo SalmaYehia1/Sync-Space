@@ -71,28 +71,37 @@ Sync-Space/
 ### Prerequisites
 Java 21, Maven, Node.js 18+, Docker.
 
-### 1. Start the databases
+### 1. Configure secrets
+Secrets are never stored in the code. Copy the example file and set your own values:
+```bash
+cp .env.example .env    # POSTGRES_PASSWORD, DB_PASSWORD, JWT_SECRET
+```
+`docker compose` reads `.env` automatically. For the backend, export `DB_PASSWORD` (same value as
+`POSTGRES_PASSWORD`) and `JWT_SECRET` (32+ characters) before starting it. Without them it falls back
+to development-only defaults.
+
+### 2. Start the databases
 ```bash
 docker compose up -d                                   # PostgreSQL
 docker run -d --name sync_space_mongo -p 27017:27017 mongo:7
 docker run -d --name sync_space_redis -p 6379:6379 redis:7
 ```
 
-### 2. Run the backend (port 8080)
+### 3. Run the backend (port 8080)
 ```bash
 cd Sync-Space-Backend
 mvn spring-boot:run
 ```
-Database settings are in `src/main/resources/application.properties`.
+Other settings (ports, database URLs) are in `src/main/resources/application.properties`.
 
-### 3. Run the whiteboard sync server (port 1234)
+### 4. Run the whiteboard sync server (port 1234)
 ```bash
 cd Sync-Space-Backend
 npm install
 node server.js          # optional: YJS_PORT, BACKEND_URL
 ```
 
-### 4. Run the frontend (port 5173)
+### 5. Run the frontend (port 5173)
 ```bash
 cd sync-space-frontend
 npm install

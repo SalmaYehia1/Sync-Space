@@ -41,3 +41,8 @@ logs
 *.log
 tmp/
 temp/
+
+# --- Runtime data (never commit) ---
+**/uploads/
+**/whiteboard-database/
+.env
